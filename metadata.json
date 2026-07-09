@@ -1,0 +1,6 @@
+{
+  "name": "ASCII Beast",
+  "description": "60fps animated ASCII art generator for Mr. Beast.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
